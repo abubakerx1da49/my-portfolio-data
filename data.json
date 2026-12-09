@@ -1,68 +1,8 @@
 {
-  "marketplace_businesses": {
-    "title": "Little Shops",
-    "description": "Small digital experiments. A few products, a few experiments, and a lot of trying to see what feels useful enough to sell.",
+  "big_projects": {
+    "title": "Big Projects",
+    "description": "The two I'm putting the most into. Proper products, built to be sold at a real price.",
     "items": [
-      {
-        "title": "Online Dollar Store",
-        "domain": "onlinedollar.store",
-        "link": "https://onlinedollar.store",
-        "visible": false,
-        "category": "marketplace",
-        "description": "I wanted to see how far a $1 digital store could go.",
-        "pricing": {
-          "product": 1,
-          "everything": 119
-        }
-      },
-      {
-        "title": "Render Assets",
-        "domain": "renderassets.shop",
-        "link": "https://renderassets.shop",
-        "visible": true,
-        "category": "marketplace",
-        "description": "A small shop for ready-to-use 3D assets.",
-        "pricing": {
-          "product": 3,
-          "everything": 119
-        }
-      },
-      {
-        "title": "DataBookShop",
-        "domain": "databook.shop",
-        "link": "https://databook.shop",
-        "category": "data",
-        "visible": true,
-        "pricing": {
-          "product": 3,
-          "everything": 119
-        },
-        "description": "I got tired of manual research, so I built data books that are easier to browse and actually use."
-      },
-      {
-        "title": "Charted Data",
-        "domain": "charted.blog",
-        "link": "https://charted.blog",
-        "category": "boilerplate",
-        "visible": false,
-        "price": {
-          "type": "onetime",
-          "amount": 119
-        },
-        "description": "A blog starter for turning Markdown into interactive data stories."
-      },
-      {
-        "title": "ResourceBunk",
-        "domain": "resourcebunk.shop",
-        "link": "https://resourcebunk.shop",
-        "visible": false,
-        "category": "marketplace",
-        "pricing": {
-          "product": 5,
-          "everything": 119
-        },
-        "description": "Digital files for people with machines that actually make things."
-      },
       {
         "title": "GoFork",
         "domain": "gofork.lol",
@@ -71,39 +11,57 @@
         "visible": false,
         "price": {
           "type": "onetime",
+          "amount": 49
+        },
+        "description": "Ready-to-ship code products and boilerplates, from desktop apps to micro-SaaS starters, sold with a one-time license so you can skip weeks of setup."
+      },
+      {
+        "title": "FajrOne",
+        "domain": "fajr.one",
+        "link": "https://fajr.one",
+        "category": "assets",
+        "visible": true,
+        "price": {
+          "type": "onetime",
           "amount": 119
         },
-        "description": "A Next.js boilerplate for selling private GitHub repositories with automated license verification and repository access."
+        "description": "An exclusive marketplace of premade app icons and brand logos, each one sold once with full rights, so nobody else ends up with the same mark."
       }
     ]
   },
-  "free_projects": {
-    "title": "Stuff I Made Free",
-    "description": "Things I built and decided to leave open for everyone. No paywall, no gatekeeping—just useful stuff I wanted to share.",
+  "subscription_projects": {
+    "title": "Subscription",
+    "description": "One small monthly price, and new drops keep landing every day.",
+    "items": [
+      {
+        "title": "Wallpeppers",
+        "domain": "patreon.com/cw/wallpeppers",
+        "link": "https://www.patreon.com/cw/wallpeppers",
+        "category": "assets",
+        "visible": true,
+        "price": {
+          "type": "monthly",
+          "amount": 3
+        },
+        "description": "A growing wallpaper library for mobile, laptop, desktop and TV frame art, with fresh drops added every day for a small monthly price."
+      }
+    ]
+  },
+  "little_shops": {
+    "title": "Little Shop",
+    "description": "My hobby store. I keep making visual assets, so I keep them in one place at one simple price.",
     "items": [
       {
         "title": "GPUIKit",
         "domain": "gpuikit.com",
         "link": "https://gpuikit.com",
-        "visible": true,
         "category": "assets",
-        "description": "I kept making visual assets, so I put 50,000+ of them in one place. For $0.",
-        "pricing": {
-          "product": 0,
-          "everything": 0
-        }
-      },
-      {
-        "title": "designmd.lol",
-        "domain": "designmd.lol",
-        "link": "https://designmd.lol",
         "visible": true,
-        "category": "tools",
-        "description": "A little library of DESIGN.md instructions for coding agents.",
         "pricing": {
-          "product": 0,
-          "everything": 0
-        }
+          "product": 19,
+          "everything": 19
+        },
+        "description": "Backgrounds, gradients, overlays, 3D letters and more, 50,000+ visual assets in one place. Everything is $19."
       }
     ]
   }
