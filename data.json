@@ -8,12 +8,12 @@
         "domain": "gofork.lol",
         "link": "https://gofork.lol",
         "category": "boilerplate",
-        "visible": false,
+        "visible": true,
         "price": {
           "type": "onetime",
           "amount": 49
         },
-        "description": "Ready-to-ship code products and boilerplates, from desktop apps to micro-SaaS starters, sold with a one-time license so you can skip weeks of setup."
+        "description": "Ready-to-ship code boilerplates, from desktop apps to micro-SaaS starters, with a one-time license."
       },
       {
         "title": "FajrOne",
@@ -25,7 +25,7 @@
           "type": "onetime",
           "amount": 119
         },
-        "description": "An exclusive marketplace of premade app icons and brand logos, each one sold once with full rights, so nobody else ends up with the same mark."
+        "description": "Exclusive premade app icons and brand logos, each sold once with full rights, so no one else has your mark."
       }
     ]
   },
@@ -43,7 +43,7 @@
           "type": "monthly",
           "amount": 3
         },
-        "description": "A growing wallpaper library for mobile, laptop, desktop and TV frame art, with fresh drops added every day for a small monthly price."
+        "description": "Wallpapers for mobile, laptop, desktop and TV frame art, with a fresh drop added every day."
       }
     ]
   },
